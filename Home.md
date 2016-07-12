@@ -13,3 +13,4 @@ This document outlines the development workflow for products and projects.
 - [Build Promotion](build-promotion)
 - [Backups](backups)
 - [Monitoring](monitoring)
+- [Failover](failover)
