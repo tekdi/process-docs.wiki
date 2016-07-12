@@ -11,3 +11,5 @@ This document outlines the development workflow for products and projects.
 
 - [Server Side Architecture](server-architecture)
 - [Build Promotion](build-promotion)
+- [Backups](backups)
+- [Monitoring](monitoring)
