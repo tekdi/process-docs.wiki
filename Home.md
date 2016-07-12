@@ -6,3 +6,7 @@ This document outlines the development workflow for products and projects.
 - [Sending Merge Requests](guidelines-for-mr)
 
 # Testing
+
+# Infrastructure
+
+- [Server Side Architecture](server-side-architecture)
