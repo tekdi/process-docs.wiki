@@ -8,7 +8,7 @@ This document outlines the development workflow for products and projects.
 # Testing
 
 # Infrastructure
-
+- [A note on Automation](automation-notes)
 - [Server Side Architecture](server-architecture)
 - [Build Promotion](build-promotion)
 - [Backups](backups)
