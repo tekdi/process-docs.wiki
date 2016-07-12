@@ -9,5 +9,5 @@ This document outlines the development workflow for products and projects.
 
 # Infrastructure
 
-- [Server Side Architecture](server-side-architecture)
+- [Server Side Architecture](server-architecture)
 - [Build Promotion](build-promotion)
