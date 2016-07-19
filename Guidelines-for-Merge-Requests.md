@@ -22,6 +22,8 @@ Examples of a bad title
 
 The description should have a brief note about the implementation and any notes for the Product Owner. Merge Requests without a Bug, Task or Feature ID in the title will be closed without merging. 
 
+Specifically for Merge Requests for *mobile app* projects, also add the link to the relevant API merge request in the comments section for the app merge request, and vice versa. 
+
 ## Coding Guidelines
 - All code submitted in the MRs should by valid PHPCS code that passes the Joomla PHPCS validation. 
 - You should limit the number of files that are changed in a single merge request to 10. If there are more than 10 files it becomes hard to review the changes, and your MR will get pushed back in the review queue. Such merge requests might also be rejected if there are too may changes in a single MR
