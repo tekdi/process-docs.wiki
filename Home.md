@@ -4,6 +4,7 @@ This document outlines the development workflow for products and projects.
 
 # Development
 - [Sending Merge Requests](guidelines-for-merge-requests)
+- [Backing up your system](developer-machine-backups)
 
 # Testing
 
