@@ -44,6 +44,6 @@ References
 
 # Automating server setup
 
-Ansible plays are available to automate setting up of a server stack as described above. The reference playbooks can be (found here)[https://github.com/techjoomla/infra-automation].
+Ansible plays are available to automate setting up of a server stack as described above. The reference playbooks can be [found here](https://github.com/techjoomla/infra-automation).
 
-Additionally, best practices on setting up automated server provisionging using Jenkins jobs are also (documented here)[jenkins-jobs-best-practices]
+Additionally, best practices on setting up automated server provisioning using Jenkins jobs are also [documented here](jenkins-jobs-best-practices)
