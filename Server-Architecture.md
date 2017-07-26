@@ -41,3 +41,9 @@ NGINX is the public facing server that handles all traffic, and proxies the Apac
 
 References
 * https://www.digitalocean.com/community/tutorials/how-to-configure-nginx-as-a-reverse-proxy-for-apache
+
+# Automating server setup
+
+Ansible plays are available to automate setting up of a server stack as described above. The reference playbooks can be (found here)[https://github.com/techjoomla/infra-automation].
+
+Additionally, best practices on setting up automated server provisionging using Jenkins jobs are also (documented here)[jenkins-jobs-best-practices]
