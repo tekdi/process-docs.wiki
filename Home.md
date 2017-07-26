@@ -12,6 +12,7 @@ This document outlines the development workflow for products and projects.
 - [A note on Automation](automation-notes)
 - [Server Side Architecture](server-architecture)
 - [Build Promotion](build-promotion)
+- [Best practices for Jenkins Jobs](jenkins-jobs-best-practices)
 - [Backups](backups)
 - [Monitoring](monitoring)
 - [Failover](failover)
