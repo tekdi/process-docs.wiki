@@ -6,6 +6,8 @@ This document outlines the development workflow for products and projects.
 # Planning
 
 # Development
+- Guidelines
+- - [Single Responsibility](https://www.codementor.io/learn-development/what-makes-good-software-architecture-101)
 - [Sending Merge Requests](guidelines-for-merge-requests)
 - [Backing up your system](developer-machine-backups)
 
