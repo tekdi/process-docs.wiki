@@ -1,4 +1,3 @@
-# Key Considerations when designing
 Treat this document as a guide cum thumb-rule for better software architecture. The intention is to solve a fair amount of design issues through a systematic approach to design. The remaining is of course upto the architect's creativity and experience :)
 
 ## Identifying the right problem
