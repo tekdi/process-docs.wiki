@@ -2,6 +2,7 @@ This document outlines the development workflow for products and projects.
 
 # Architecture / Design
 - [Guidelines for good architecture](architecture-guidelines)
+- [Key considerations for architecture](architecture-key-considerations)
 
 # Planning
 
