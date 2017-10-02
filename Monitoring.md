@@ -13,5 +13,5 @@ All Home pages should be set up for uptime monitoring with the following alert l
 The monitoring tool should be set up to send all alerts via email and critical ones via SMS.
 
 **Recommended Tools**
-1. (Sensu)[https://sensuapp.org/]
-2. (Uchiwa)[https://uchiwa.io/#/]
+1. [Sensu](https://sensuapp.org/)
+2. [Uchiwa](https://uchiwa.io/#/)
