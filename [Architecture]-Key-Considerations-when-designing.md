@@ -35,4 +35,9 @@ The final step would be to identify the transitions of the entities, and also th
 
 
 ## Abstraction
-There's plenty of reads out there which talk about abstraction and why it's good (and bad). 
+There's plenty of reads out there which talk about abstraction and why it's good (and bad). However at it's core, abstraction allows us to swap one component of the system with another or use multiple compatible components together. It is a good idea to define an interface when defining an abstraction. Each swappable component is then nothing but an implementation of that interface.
+> CPG / Omnipay is a good example where the various actions that can be performed on a payment gateway are abstracted into an interface. The JSocial library is another example. 
+> Similarly in case of TJ Reports, each report plugin extends the base model for reports. This too is form of an abstraction.
+> The mysql / postgresql adapters in Joomla is another good example of abstraction
+
+Identify places which can benefit from abstraction. This will also help design the entity correctly.
