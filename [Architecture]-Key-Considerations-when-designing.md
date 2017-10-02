@@ -17,17 +17,22 @@ This is a no brainer really. Make sure that whatever architecture you decide - i
 - Gain an understanding of how these webservers and database servers work and scale. 
 
 ## Entity - Relations - Transitions
-This is an important thought process. When evolving the design, start by identifying all entities and the attributes for each entity.
+This is an important thought process. When evolving the design, start by identifying all entities and the attributes for each entity. Pay close attention to sub-entities if any. 
+> An example is to treat order and order items as separate entities. However each item is linked to exactly one order.
+
+Next, identify the relations between the entities. At this point, make sure any data retrieval complexity is addressed. Factor in any ACL decisions at this point. 
+
+The final step would be to identify the transitions of the entities, and also the transition of related entities if any.
+> A transition could be a simple state transition like a job going from New > In Progress > Complete or something complicated like dealing with partial order completion. 
+> Another example would be that of an LMS, where the tracking states of a lesson could be _Started_, _Pass_ and _Fail_ , resulting in the status transition of the parent course to an appropriate status.
+
 
 
 ## API first approach
-This is a very intersting 
-
-
 
 
 ## Flexibility
 
 
 ## Abstraction
-
+There's plenty of reads out there which talk about abstraction and why it's good (and bad). 
