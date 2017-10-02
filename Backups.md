@@ -15,15 +15,15 @@ Log files such as payments logs, error logs should be backuped and stored to rem
 **Recovery Point Objective (RPO)**
 This is the number of hours / days for which data might be lost in case we have to restore from a latest backup. In this case you might have different RPO for database, files etc.
 
-** Recovery Time Objective (RTO)**
+**Recovery Time Objective (RTO)**
 This is the amount of time in hours which is needed to restore the latest backup and have the system up and running. This can be calculated by the the crash / recovery testing. 
 
-** Backup Files Life Cycle**
+**Backup Files Life Cycle**
 The backups stored at remote server should be deleted after 30 days automatically. 
 
 
 
-** Notes - **
+**Notes -**
 1. No two backup processes timings should collapse with each other.
 2. Backups should be encrypted for the security.
 3. Recovery testing should happen atleast once in a month to ensure backup are happening correctly.
