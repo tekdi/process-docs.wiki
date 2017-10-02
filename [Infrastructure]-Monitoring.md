@@ -47,8 +47,8 @@ All these will help monitor the performance of the system and catch patterns tha
 The monitoring tool should be set up to send all alerts via email and critical ones via SMS.
 
 **Recommended Tools**
-1. [Sensu](https://sensuapp.org)
+1. Sensu (https://sensuapp.org)
 2. Grafana (https://grafana.com)
-3. [Uchiwa](https://uchiwa.io)
-4. [mist.io](https://mist.io)
-5. [Promethus](https://prometheus.io/)
+3. Uchiwa (https://uchiwa.io)
+4. mist.io (https://mist.io)
+5. Promethus (https://prometheus.io/)
