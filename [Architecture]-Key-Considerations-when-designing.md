@@ -6,7 +6,10 @@ It will all start with defining the right problem. Analyse the available use cas
 ## Scaling & Performance
 This is a no brainer really. Make sure that whatever architecture you decide - it scales and is performant. This includes, but not limited to
 - Choosing the right database schema and field types
-- Don't plan for complex queries. Anticipate data retrieval and reporting needs and design the data in an efficient manner
+- Don't plan for complex queries. Anticipate data retrieval and reporting needs, and design the data in an efficient manner
+- Based on the retrieval patterns identify column indexes. Make use of unique, composite indexes as necessary. Also note that adding indexes increases INSERT times, so important to not go overboard on these. 
+- - A thumb rule is to add indexes on cross referenced data (foreign key columns)
+- - Know that composite indexes are used [left to right](http://use-the-index-luke.com/sql/where-clause/the-equals-operator/concatenated-keys)
 - Encourage developers to actually do performance tests to get an idea of how their code scales
 - Gain an understanding of the line between code performance and DB performance. It's easier to scale code by putting the same code into multiple servers. Scaling databases is a different challenge
 - Gain an understanding of the characteristics of various types of databases. 
@@ -41,3 +44,9 @@ There's plenty of reads out there which talk about abstraction and why it's good
 > The mysql / postgresql adapters in Joomla is another good example of abstraction
 
 Identify places which can benefit from abstraction. This will also help design the entity correctly.
+
+## Additional Reading
+- http://soapatterns.org/design_patterns/process_abstraction
+- http://serviceorientation.com/serviceorientation/service_abstraction
+- http://serviceorientation.com/serviceorientation/service_composability
+- http://soapatterns.org/design_patterns/entity_abstraction
