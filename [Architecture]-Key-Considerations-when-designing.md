@@ -8,15 +8,15 @@ This is a no brainer really. Make sure that whatever architecture you decide - i
 - Choosing the right database schema and field types
 - Don't plan for complex queries. Anticipate data retrieval and reporting needs, and design the data in an efficient manner
 - Based on the retrieval patterns identify column indexes. Make use of unique, composite indexes as necessary. Also note that adding indexes increases INSERT times, so important to not go overboard on these. 
-- - A thumb rule is to add indexes on cross referenced data (foreign key columns)
-- - Know that composite indexes are used [left to right](http://use-the-index-luke.com/sql/where-clause/the-equals-operator/concatenated-keys)
+  - A thumb rule is to add indexes on cross referenced data (foreign key columns)
+  - Know that composite indexes are used [left to right](http://use-the-index-luke.com/sql/where-clause/the-equals-operator/concatenated-keys)
 - Encourage developers to actually do performance tests to get an idea of how their code scales
 - Gain an understanding of the line between code performance and DB performance. It's easier to scale code by putting the same code into multiple servers. Scaling databases is a different challenge
 - Gain an understanding of the characteristics of various types of databases. 
-- - MySQL / Postgres are relational databases. Understand indexing and other things that affect and improve performance.
-- - Mongo is a NoSQL document database (No joins), offers better querying capabilities than 
-- - Redis is more of a in-memory key value store
-- - Cassandra is a key-value store but scales massively. Suited for write heavy loads
+  - MySQL / Postgres are relational databases. Understand indexing and other things that affect and improve performance.
+  - Mongo is a NoSQL document database (No joins), offers better querying capabilities than 
+  - Redis is more of a in-memory key value store
+  - Cassandra is a key-value store but scales massively. Suited for write heavy loads
 - Gain an understanding of how these webservers and database servers work and scale. 
 
 ## Entity - Relations - Transitions
@@ -28,7 +28,7 @@ Next, identify the relations between the entities. At this point, make sure any 
 The final step would be to identify the transitions of the entities, and also the transition of related entities if any.
 > A transition could be a simple state transition like a job going from New > In Progress > Complete or something complicated like dealing with partial order completion. 
 > Another example would be that of an LMS, where the tracking states of a lesson could be _Started_, _Pass_ and _Fail_ , resulting in the status transition of the parent course to an appropriate status.
-
+When designing the transitions, also design validations & ACL if any. Example, an order that is complete may not be moved back to pending state by anyone except an Admin.
 
 
 ## API first approach
