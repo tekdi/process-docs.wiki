@@ -8,7 +8,7 @@ Following things should be logged by coding -
 1. **Payment Statuses** - All payment gateways communications and their responses should be logged via code.
 2. **Error Handling through Exceptions** - Eg - If a code requires some parameters and if it is not fulfilled, then error / notices should be logged. This will help in finding the flows in code that were left unintentionally.
 
-**Notes - **
+**Notes -**
 1. You should prefer debugging with the help of log files rather than accessing prod db and coding files.
 2. Please make sure these log files are backup before log rotation is done, So as to ensure we do not loose critical information which could help in debugging a issue. Please read (this section for backup policy)[https://github.com/tekdi/process-docs/wiki/Backups].
  
