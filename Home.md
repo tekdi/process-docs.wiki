@@ -9,6 +9,7 @@ This document outlines the development workflow for products and projects.
 # Development
 - Guidelines
 - - [Single Responsibility](https://www.codementor.io/learn-development/what-makes-good-software-architecture-101)
+- - [Entity-Relations-Actions](entity-relations-actions)
 - [Sending Merge Requests](guidelines-for-merge-requests)
 - [Backing up your system](developer-machine-backups)
 
